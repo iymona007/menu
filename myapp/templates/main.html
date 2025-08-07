@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Menu</title>
+</head>
+<body>
+    <h1>Menu ro'yxati</h1>
+
+    {% for menu in context %}
+        <div>
+            <h2>{{ menu.nomi }}</h2>
+            <p>Turi: {{ menu.turi }}</p>
+            <p>Sana: {{ menu.sana }}</p>
+
+            {% if menu.rasm %}
+                <img src="{{ menu.rasm.url }}" alt="Rasm" width="200">
+            {% else %}
+                <p>Rasm mavjud emas</p>
+            {% endif %}
+        </div>
+        <hr>
+    {% endfor %}
+
+</body>
+</html>
